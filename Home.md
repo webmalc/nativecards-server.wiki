@@ -4,9 +4,7 @@
 
 **Deck(CommonInfo)**: title, description, is_enabled, user, is_default [ image ]
 
-**Card(CommonInfo)**: word, definition, pronunciation, examples, deck [ image ]
-
-**CardStatus(CommonInfo)**: word, complete, last_showed_at, priority
+**Card(CommonInfo)**: word, definition, pronunciation, examples, deck, complete, last_showed_at, priority [ image ]
 
 ## The additional classes
 
